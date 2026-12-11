@@ -52,17 +52,18 @@ def consulta():
                 print("Opção inválida, tente novamente!")
 """
 
-# Pequenas mudanças feitas. As variaveis globais vão ficar na main , foi feito a troca para os parametos da função.
+# Pequenas mudanças feitas. Como  as variaveis globais vão ficar na main , foi feito a troca para os parametos da função.
 # Cada cadastro de consulta vai ser um dicionario(Info. do paciente com as palavras chave),todos eles vão estar dentro de uma lista pra facilitar a soma de consultas.
-# Coloquei um while pra englobar toda a função. Dessa forma o usuario pode dadastrar quantas consultas quiser de uma vez só. 
-import os
+# Colocado um while pra englobar toda a função. Dessa forma o usuario pode dadastrar quantas consultas quiser de uma vez só. 
+
+import os # importação para a limpeza da tela sempre que entrar nesse menu.
 
 def consulta(consultas, marcador_consulta, faturamento_consulta):
     while True:
         os.system("cls" if os.name == "nt" else "clear")#Limpa a tela antes de exibir o titulo. Pra ficar mais organizado o output
         print("\n=== CONSULTAS ===")
 
-        #Tratamento dos dados do paciente.(Nome|telefone|data)
+        #Tratamento dos dados do paciente com try except .(Nome|telefone|data)
         while True:
             try:
                 nome_consulta = input("Digite o nome do paciente: ").strip()
@@ -89,7 +90,7 @@ def consulta(consultas, marcador_consulta, faturamento_consulta):
             except ValueError:
                 print("Entrada inválida! Digite 1, 2 ou 3.")
                 continue
-            # Pequena reosganizaçao , pra melhor visualizaçao das informações.
+            # Pequena reorganizaçao , pra melhor visualizaçao das informações.
             # Unificando o print das expecialidades no final. o Case mostra cada uma e atribui valor.    
             match especialidade:
                 case 1:
@@ -128,7 +129,7 @@ def consulta(consultas, marcador_consulta, faturamento_consulta):
             else:
                 print("Dígito errado, tente novamente!")
 
-        # Pergunta se deseja continuar cadastrando ou voltar para a main
+        # While para cadastrar quantas consultas quiser antes de voltar pra main
         while True:
             continuar = input("\nDeseja cadastrar outra consulta? ('S' para sim, 'N' para voltar ao menu): ").strip().upper()
             if continuar == "S":
