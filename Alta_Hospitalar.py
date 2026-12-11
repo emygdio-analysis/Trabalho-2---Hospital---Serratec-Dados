@@ -35,15 +35,15 @@ def alta_hospitalar():
 import os
 from Listar_Quartos import listar_quartos # Aparecer a lista de quartos aqui também.
 
-#pequenas mudanças feitas
+#Pequenas mudanças feitas.
 
 def alta_hospitalar(quartos, pacientes_internados):
     while True:
         os.system("cls" if os.name == "nt" else "clear")# Limpar o menu anterior
-        listar_quartos(quartos)
+        listar_quartos(quartos)# Lista atualizada dos quartos
         print("\n=== ALTA HOSPITALAR ===\n")
         
-
+        #Tratamento com try except para validação.
         try:
             numero = int(input("Coloque o número do quarto que receberá alta (1 a 20): "))
         except ValueError:
