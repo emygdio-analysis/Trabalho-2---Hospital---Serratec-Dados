@@ -7,3 +7,5 @@
 ###  Lucas Gonzaga Rodrigues
 ###  Maurício Graça Vieira Wendling
 ###  Pedro Rodrigues Couto
+
+Obs: Para melhor organização do Código utilizamos uma função em cada arquivo e importamos todas elas na main.
