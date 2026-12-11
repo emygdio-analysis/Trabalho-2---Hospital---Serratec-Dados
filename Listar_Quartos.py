@@ -9,7 +9,7 @@ def listar_quartos():
  
 """
 
-#A funçao anterior só criava uma lista com 20 zeros que não fica compativel com outros dados.
+#A funçao anterior só criava uma lista com 20 zeros que não fica compativel com as outras funções.
 import os
 
 
@@ -42,7 +42,6 @@ quartos_teste[2] = True
 quartos_teste[7] = True
 quartos_teste[19] = True
 
-# Executa a função
 listar_quartos(quartos_teste)
 
 """
