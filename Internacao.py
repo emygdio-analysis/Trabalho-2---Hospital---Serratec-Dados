@@ -80,8 +80,8 @@ def internacao(quartos, pacientes_internados, qtd_internacoes):
                     raise ValueError("Nome inválido! Não pode ficar vazio nem conter apenas números.")
 
                 telefone = input("Digite o telefone de contato com ddd (apenas números): ").strip()
-                if not telefone.isdigit() or len(telefone) < 11:
-                    raise ValueError("Telefone inválido! Digite apenas números (mínimo 11 dígitos).")
+                if not telefone.isdigit() or len(telefone) < 8:
+                    raise ValueError("Telefone inválido! Digite apenas números (mínimo 8 dígitos).")
 
                 data = input("Digite a data da internação (apenas números, ex: 11122026): ").strip()
                 if len(data) != 8 or not data.isdigit():  # Verifica se toda a entrada é número
