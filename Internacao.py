@@ -66,7 +66,7 @@ listar_quartos()
 import os
 from Listar_Quartos import listar_quartos
 
-#Função de criar os quartos estava senod feita aqui , mas foi passada pra main , por ser uma função auxiliar pequena .
+#Função de criar os quartos estava sendo feita aqui , mas foi passada pra main , por ser uma função auxiliar e pequena .
 def internacao(quartos, pacientes_internados, qtd_internacoes):
     while True:
         os.system("cls" if os.name == "nt" else "clear")
