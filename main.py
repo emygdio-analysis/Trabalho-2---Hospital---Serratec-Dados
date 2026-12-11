@@ -7,8 +7,10 @@ Pequeno check list com a organização de cada função:
  5 - Faturamento
  6 - Sair do Programa
 
- Para ficar mais organizado e para melhor visualização vou fazer import de todas as funções pra cá, 
+ Para ficar mais organizado e para melhor visualização foi feito import de todas as funções pra cá, 
  ao invés de fazer um bloco gigante com todo o codigo.
+
+ **Cada arquivo .py tem seu respectivo codigo comentado e as mudanças feitas pelo grupo.
 
 
 """
