@@ -66,13 +66,13 @@ listar_quartos()
 import os
 from Listar_Quartos import listar_quartos
 
-
+#Função de criar os quartos estava senod feita aqui , mas foi passada pra main , por ser uma função auxiliar pequena .
 def internacao(quartos, pacientes_internados, qtd_internacoes):
     while True:
         os.system("cls" if os.name == "nt" else "clear")
         print("=== INTERNAÇÃO ===")
 
-        # Tratamento dos dados do paciente com try except.(Nome|telefone|data)
+        # Tratamento dos dados do paciente com try except.(Nome|telefone|data) obs: Foi reutilizado o mesmo padrão feito em consulta.
         while True:
             try:
                 nome_internacao = input("Digite o nome do paciente: ").strip()
@@ -126,7 +126,7 @@ def internacao(quartos, pacientes_internados, qtd_internacoes):
                 input("Pressione ENTER para tentar novamente...")
                 continue
 
-        # While na funçao toda pra poder internar mais de um paciente
+        # While na funçao toda pra poder internar mais de um paciente.
         continuar = input("\nDeseja internar outro paciente? (S/N): ").strip().upper()
         if continuar != "S":
             return qtd_internacoes
