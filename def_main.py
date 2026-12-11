@@ -47,5 +47,3 @@ def main():
 
         except ValueError:
             print("\nEntrada inválida! Digite apenas um número inteiro entre 1 e 6.")
-    
-
